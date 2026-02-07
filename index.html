@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRS Pensiones Rivera Sánchez | Expertos en Pensiones IMSS, ISSSTE, AFORE | Querétaro</title>
+    <meta name="description" content="PRS Pensiones - Despacho especializado en pensiones IMSS, ISSSTE, AFORE en Querétaro. 6 años de experiencia. Ayuda por desempleo hasta $35,193. Evaluación profesional: $600.">
+    <style>
+        /* PALETA ELEGANTE: ARENA, CAFÉ, NEGRO Y BLANCO */
+        :root {
+            --arena-suave: #F5E9D4;
+            --cafe-elegante: #8B7355;
+            --cafe-oscuro: #5D4C3C;
+            --negro-elegante: #2C2C2C;
+            --blanco-puro: #FFFFFF;
+            --dorado-suave: #D4B483;
+            --cafe-claro: #A9927D;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.7;
+            color: var(--negro-elegante);
+            background-color: var(--arena-suave);
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%238b7355' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        /* HEADER ELEGANTE */
+        .header {
+            background: linear-gradient(135deg, var(--cafe-oscuro) 0%, var(--cafe-elegante) 100%);
+            color: var(--blanco-puro);
+            padding: 1.2rem 0;
+            box-shadow: 0 4px 20px rgba(93, 76, 60, 0.15);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* LOGO PRS PENSIONES */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--dorado-suave);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 24px;
+            color: var(--cafe-oscuro);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border: 2px solid var(--blanco-puro);
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: var(--blanco-puro);
+            margin-bottom: 4px;
+            letter-spacing: 0.5px;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            color: var(--dorado-suave);
+            opacity: 0.95;
+            font-style: italic;
+        }
+        
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(rgba(139, 115, 85, 0.92), rgba(93, 76, 60, 0.92)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--blanco-puro);
+            text-align: center;
+            padding: 5rem 1rem;
+            margin-bottom: 3rem;
+            border-bottom: 5px solid var(--dorado-suave);
+        }
+        
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1.2rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-weight: normal;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+        
+        /* BOTONES ELEGANTES */
+        .btn {
+            display: inline-block;
+            padding: 1.1rem 2.2rem;
+            margin: 0.8rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--cafe-claro) 0%, var(--cafe-elegante) 100%);
+            color: var(--blanco-puro);
+            border: 2px solid var(--dorado-suave);
+        }
+        
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: var(--blanco-puro);
+            border: 2px solid #25D366;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+        }
+        
+        /* SERVICIOS ELEGANTES */
+        .servicios {
+            padding: 4rem 1rem;
+            background: var(--blanco-puro);
+            border-radius: 15px;
+            margin: 2rem auto;
+            max-width: 1200px;
+            box-shadow: 0 8px 30px rgba(139, 115, 85, 0.1);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--cafe-oscuro);
+            font-size: 2.2rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: var(--dorado-suave);
+        }
+        
+        .servicios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        
+        .servicio-card {
+            background: var(--arena-suave);
+            padding: 2.2rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(139, 115, 85, 0.08);
+            border-left: 5px solid var(--cafe-elegante);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .servicio-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--dorado-suave), var(--cafe-elegante));
+        }
+        
+        .servicio-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px rgba(139, 115, 85, 0.15);
+        }
+        
+        .servicio-card h3 {
+            margin-bottom: 1.2rem;
+            color: var(--cafe-oscuro);
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .servicio-card ul {
+            list-style: none;
+        }
+        
+        .servicio-card li {
+            padding: 0.7rem 0;
+            border-bottom: 1px solid rgba(139, 115, 85, 0.1);
+            position: relative;
+            padding-left: 2rem;
+            color: var(--negro-elegante);
+        }
+        
+        .servicio-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--cafe-elegante);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        /* CONTACTO ELEGANTE */
+        .contacto {
+            background: var(--blanco-puro);
+            padding: 3.5rem 1rem;
+            margin: 3rem auto;
+            border-radius: 15px;
+            max-width: 800px;
+            box-shadow: 0 8px 30px rgba(139, 115, 85, 0.1);
+            border: 1px solid rgba(139, 115, 85, 0.1);
+        }
+        
+        .contacto-info {
+            background: var(--arena-suave);
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--cafe-elegante);
+        }
+        
+        .contacto-info p {
+            margin: 1rem 0;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(139, 115, 85, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--negro-elegante);
+        }
+        
+        /* POLÍTICA DE HONORARIOS */
+        .politica-honorarios {
+            background: linear-gradient(135deg, var(--arena-suave) 0%, var(--blanco-puro) 100%);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border: 2px solid var(--dorado-suave);
+        }
+        
+        .politica-honorarios h4 {
+            color: var(--cafe-oscuro);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        /* WHATSAPP FLOTANTE ELEGANTE */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: var(--blanco-puro);
+            padding: 18px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            border: 2px solid var(--blanco-puro);
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+        }
+        
+        /* FOOTER ELEGANTE */
+        .footer {
+            background: linear-gradient(135deg, var(--cafe-oscuro) 0%, var(--negro-elegante) 100%);
+            color: var(--blanco-puro);
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-top: 4rem;
+            border-top: 5px solid var(--dorado-suave);
+        }
+        
+        .footer h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--dorado-suave);
+        }
+        
+        .footer p {
+            opacity: 0.9;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .header .container {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .servicios-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                padding: 15px 20px;
+                font-size: 0.9rem;
+            }
+            
+            .logo {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER CON NUEVO LOGO -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">PRS</div>
+                <div class="logo-text">
+                    <h1>PRS PENSIONES</h1>
+                    <p>Rivera Sánchez - Expertos Legales</p>
+                </div>
+            </div>
+            <nav>
+                <a href="#servicios" style="color: var(--dorado-suave); margin: 0 10px; text-decoration: none;">Servicios</a>
+                <a href="#contacto" style="color: var(--dorado-suave); margin: 0 10px; text-decoration: none;">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h2>¿Su Pensión IMSS/ISSSTE fue Negada o Retrasada?</h2>
+            <p>Con más de 6 años de experiencia especializada en Querétaro, garantizamos el proceso correcto para obtener su pensión digna. Revisamos su información para evaluación inicial profesional.</p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn btn-primary">Evaluación: $600</a>
+                <a href="https://wa.me/5214423674259?text=Hola,%20vi%20su%20página%20de%20PRS%20Pensiones%20y%20necesito%20asesoría%20sobre%20mi%20pensión" 
+                   class="btn btn-whatsapp" target="_blank">WhatsApp Inmediato</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestras Especialidades</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <h3>📋 Pensiones IMSS</h3>
+                    <ul>
+                        <li>Pensión por Vejez y Cesantía en Edad Avanzada</li>
+                        <li>Invalidez y Pensión por Viudez</li>
+                        <li>Modalidad 40 (Proyección)</li>
+                        <li>Reactivación de Semanas Cotizadas</li>
+                        <li>Solución de Inconsistencias del IMSS - cualquier problema</li>
+                        <li>Recursos ante Negativas de pensión del IMSS</li>
+                    </ul>
+                    
+                    <!-- NUEVA SECCIÓN: OTRAS OPCIONES QUE TE PUEDEN INTERESAR -->
+                    <div class="otras-opciones" style="margin-top: 2rem; padding: 1.5rem; background: linear-gradient(135deg, var(--dorado-suave) 0%, var(--cafe-claro) 100%); border-radius: 10px; border-left: 4px solid var(--cafe-oscuro);">
+                        <h4 style="color: var(--cafe-oscuro); margin-bottom: 1rem; display: flex; align-items: center; gap: 10px;">🔍 Tenemos Otras opciones y solución para obtener tu pensión que te pueden interesar.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="servicio-card">
+                    <h3>🏛️ Pensiones ISSSTE</h3>
+                    <ul>
+                        <li>Pensión Ordinaria (Décimo transitorio y cuentas individuales)</li>
+                        <li>Cálculo Precise de Derechos</li>
+                        <li>Recursos Administrativos y Judiciales</li>
+                        <li>Si cotizaste IMSS antes de cotizar ISSSTE evaluamos para la posibilidad de obtener pensión IMSS</li>
+                        <li>Portabilidad ISSSTE a IMSS</li>
+                    </ul>
+                </div>
+                
+                <div class="servicio-card">
+                    <h3>💰 AFORE y Apoyos Económicos</h3>
+                    <ul>
+                        <li>Proyecciones Personalizadas</li>
+                        <li><strong>Te ayudamos a obtener tu Ayuda por Desempleo hasta $35,193</strong></li>
+                        <li>Asesoría para Incapacidad parcial permanente</li>
+                        <li>Recuperación de recursos del AFORE</li>
+                        <li>Te explicamos qué es lo que te corresponde de tu AFORE</li>
+                        <li>Gestión de Ahorro para el Retiro</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto Directo</h2>
+            <div class="contacto-info">
+                <p>📍 <strong>Dirección Oficina:</strong> Av. Circunvalación #7 Interior 1, Col. Jardines de Querétaro, Centro, Qro.</p>
+                <p>📞 <strong>Teléfono/WhatsApp:</strong> <a href="tel:+524423674259" style="color: var(--cafe-elegante); text-decoration: none;">442 367 4259</a></p>
+                <p>📧 <strong>Correo Electrónico:</strong> <a href="mailto:cerisa6689@gmail.com" style="color: var(--cafe-elegante); text-decoration: none;">cerisa6689@gmail.com</a></p>
+                <p>🕒 <strong>Horario de Atención:</strong> Lunes a Viernes 9:00 AM - 6:00 PM | Sábados con cita previa</p>
+                
+                <div class="politica-honorarios">
+                    <h4>⚖️ Política Transparente de Honorarios</h4>
+                    <p>✅ <strong>Evaluación Inicial:</strong> Tiene costo de $600 (incluye análisis detallado)</p>
+                    <p>✅ <strong>Servicios Profesionales:</strong> CON COBRO DE HONORARIOS</p>
+                    <p>✅ <strong>Contrato por Escrito:</strong> Todo acordado formalmente</p>
+                    <p>✅ <strong>Confidencialidad:</strong> Garantizada en todos los casos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <h3>PRS PENSIONES RIVERA SÁNCHEZ</h3>
+            <p>Despacho especializado con más de 6 años de experiencia en trámites de pensión en Querétaro.</p>
+            <p style="margin-top: 1.5rem; opacity: 0.8; font-size: 0.9rem;">
+                © 2024 PRS Pensiones Rivera Sánchez. Todos los derechos reservados.<br>
+                Los montos mencionados son referenciales y sujetos a cambios según legislación vigente.
+            </p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE ELEGANTE -->
+    <a href="https://wa.me/524423674259?text=Hola,%20vi%20su%20página%20web%20de%20PRS%20Pensiones%20y%20necesito%20asesoría%20especializada%20sobre%20mi%20pensión%20IMSS/ISSSTE" 
+       class="whatsapp-float" target="_blank">
+        <span style="font-size: 1.6rem;">💬</span>
+        <span>WhatsApp 24/7</span>
+    </a>
+
+    <script>
+        // JavaScript para funcionalidades básicas
+        document.addEventListener('DOMContentLoaded', function() {
+            // WhatsApp dinámico según horario
+            const now = new Date();
+            const hour = now.getHours();
+            const whatsappBtn = document.querySelector('.whatsapp-float');
+            
+            if (hour < 9 || hour > 18) {
+                whatsappBtn.querySelector('span:last-child').textContent = 'WhatsApp 24/7';
+            }
+            
+            // Smooth scroll para enlaces internos
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if(targetId !== '#') {
+                        const targetElement = document.querySelector(targetId);
+                        if(targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 80,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+            
+            // Efecto de aparición en tarjetas
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Aplicar a tarjetas de servicios
+            document.querySelectorAll('.servicio-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
+                    
+                    
